@@ -1,0 +1,43 @@
+.container {
+  background-color: #0c0417;
+  max-width: 1707px;
+  padding: 211px 368px 195px;
+  position: relative;
+}
+.spotify {
+  width: 140px;
+  height: auto;
+  position: absolute;
+  top: 55px;
+  left: 35px;
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 32px;
+  text-align: center;
+}
+.btns {
+  border: 3px solid #1ed760;
+  border-radius: 65px;
+  padding: 36px 57px 41px;
+}
+@media (max-width: 1200px) {
+  .container {
+    padding: 100px 150px 100px;
+  }
+  .spotify {
+    top: 20px;
+    left: 10px;
+  }
+}
+@media (max-width: 767px) {
+  .container {
+    padding: 70px 100px 70px;
+  }
+  .btns {
+    padding: 20px;
+  }
+}

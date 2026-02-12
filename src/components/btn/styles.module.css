@@ -1,0 +1,29 @@
+.list {
+  display: flex;
+  gap: 18px;
+  justify-content: center;
+  align-items: center;
+}
+
+.img {
+  width: 98px;
+  height: 98px;
+}
+
+.img:hover {
+  color: #1181f1;
+  box-shadow: 0 30px 35px 0 rgba(65, 115, 166, 0.15);
+  position: relative;
+  bottom: 10px;
+}
+.img:active {
+  color: #1181f1;
+}
+.link {
+  position: relative;
+}
+@media (max-width: 767px) {
+  .list {
+    flex-direction: column;
+  }
+}
